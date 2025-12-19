@@ -1,0 +1,2 @@
+# minimal_blog_magazine website
+minimal_blog_magazine website
